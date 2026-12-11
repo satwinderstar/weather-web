@@ -1,5 +1,5 @@
 
-name: weather-web
+name: Deploy Weather Web
 
 on:
   push:
@@ -38,7 +38,7 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Build Website
+      - name: Build Weather Website
         run: npm run build
 
       - name: Setup GitHub Pages
